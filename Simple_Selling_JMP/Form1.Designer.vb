@@ -268,7 +268,7 @@ Partial Class Form1
         ' 
         ' btnPrint
         ' 
-        btnPrint.Location = New Point(714, 543)
+        btnPrint.Location = New Point(757, 214)
         btnPrint.Name = "btnPrint"
         btnPrint.Size = New Size(135, 31)
         btnPrint.TabIndex = 20
