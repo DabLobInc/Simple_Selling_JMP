@@ -194,7 +194,7 @@ Public Class Form1
         Dim confirm = MessageBox.Show("Are you sure you want to cancel this order?", "Confirm Cancel", MessageBoxButtons.YesNo, MessageBoxIcon.Question)
         If confirm = DialogResult.Yes Then
             ClearSaleForm(False)
-            MessageBox.Show("Order cleared.")
+            MessageBox.Show("Order cleared. jas help")
         End If
     End Sub
 End Class
